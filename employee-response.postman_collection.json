@@ -1,0 +1,351 @@
+{
+	"info": {
+		"_postman_id": "16f6e85d-fde0-4680-8590-32821c2af279",
+		"name": "employee response",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47027932"
+	},
+	"item": [
+		{
+			"name": "response.json",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Suhana\",\r\n  \"email\": \"rusi@gmail.com\",\r\n  \"phone\":\"7868097899\",  \r\n  \"address\": \"Kotamitta\",\r\n  \"lastName\": \"Shaik\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/employees",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"employees"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "response.json",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Nameera\",\r\n  \"email\": \"nameera88@gmail.com\",\r\n  \"phone\":\"9998097899\",  \r\n  \"address\": \"VMR Nagar\",\r\n  \"lastName\": \"Shaik\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/employees",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"employees"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "response.json",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Sameera\",\r\n  \"email\": \"sameera88@gmail.com\",\r\n  \"phone\":\"9998097800\",  \r\n  \"address\": \"VMR Nagar\",\r\n  \"lastName\": \"Shaik\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/employees",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"employees"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "response.json",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Vofi\",\r\n  \"email\": \"vofi111@gmail.com\",\r\n  \"phone\":\"8098097800\",  \r\n  \"address\": \"Kotamitta\",\r\n  \"lastName\": \"Shaik\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/employees",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"employees"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "response.json",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Shannu\",\r\n  \"email\": \"shannu@gmail.com\",\r\n  \"phone\":\"8098097800\",  \r\n  \"address\": \"Dhanalakshmipuram\",\r\n  \"lastName\": \"Syed\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/employees",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"employees"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "response.json",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Shannu\",\r\n  \"email\": \"shannu@gmail.com\",\r\n  \"phone\":\"8098097800\",  \r\n  \"address\": \"Dhanalakshmipuram\",\r\n  \"lastName\": \"Syed\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/employees/details/sameera@gmail.com",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"employees",
+						"details",
+						"sameera@gmail.com"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "response.json",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Shannu\",\r\n  \"email\": \"shannu@gmail.com\",\r\n  \"phone\":\"8098097800\",  \r\n  \"address\": \"Gandhi Nagar\",\r\n  \"lastName\": \"Syed\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/employees/email/shannu@gmail.com",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"employees",
+						"email",
+						"shannu@gmail.com"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "response.json",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Shannu\",\r\n  \"email\": \"shannu@gmail.com\",\r\n  \"phone\":\"8098097800\",  \r\n  \"address\": \"Gandhi Nagar\",\r\n  \"lastName\": \"Syed\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/employees/email/hql/sameera@gmail.com",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"employees",
+						"email",
+						"hql",
+						"sameera@gmail.com"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "response.json",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Shannu\",\r\n  \"email\": \"shannu@gmail.com\",\r\n  \"phone\":\"8098097800\",  \r\n  \"address\": \"Gandhi Nagar\",\r\n  \"lastName\": \"Syed\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/employees/name/native/Sana",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"employees",
+						"name",
+						"native",
+						"Sana"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "response.json",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"nameera\",\r\n  \"email\": \"nameera88@gmail.com\",\r\n  \"phone\":\"8098097800\",  \r\n  \"address\": \"VMR Nagar\",\r\n  \"lastName\": \"Shaik\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/employees/nameera88@gmail.com",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"employees",
+						"nameera88@gmail.com"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "response.json",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \r\n  \"phone\":\"8098097770\" \r\n  \r\n  \r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/employees/phone/shannu@gmail.com",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"employees",
+						"phone",
+						"shannu@gmail.com"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
